@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Palette: Emerald Teal + Warm Gold + Indigo + Coral -->
+    <color name="brand_primary">#0F766E</color>
+    <color name="brand_primary_dark">#115E59</color>
+    <color name="brand_primary_bright">#14B8A6</color>
+    <color name="brand_primary_light">#CCFBF1</color>
+
+    <color name="brand_secondary">#F59E0B</color>
+    <color name="brand_secondary_dark">#D97706</color>
+    <color name="brand_secondary_light">#FEF3C7</color>
+
+    <color name="brand_indigo">#4F46E5</color>
+    <color name="brand_indigo_light">#E0E7FF</color>
+
+    <color name="brand_coral">#E11D48</color>
+    <color name="brand_coral_light">#FFE4E6</color>
+
+    <color name="brand_success">#059669</color>
+    <color name="brand_success_light">#D1FAE5</color>
+
+    <color name="brand_warning">#EA580C</color>
+    <color name="brand_warning_light">#FFEDD5</color>
+
+    <!-- Surfaces & Text -->
+    <color name="bg_app">#F1F6F5</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_input">#F8FAFC</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="divider">#E2E8F0</color>
+</resources>

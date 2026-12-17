@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Shadow -->
+    <path
+        android:pathData="M18,80C18,76 31,74 48,74C65,74 78,76 78,80C78,84 65,86 48,86C31,86 18,84 18,80Z"
+        android:fillColor="#280F172A" />
+
+    <!-- 3D Card Base -->
+    <path
+        android:pathData="M20,22H78C81.3,22 84,24.7 84,28V70C84,73.3 81.3,76 78,76H20C16.7,76 14,73.3 14,70V28C14,24.7 16.7,22 20,22Z"
+        android:fillColor="#B45309" />
+    <path android:pathData="M18,19H76C79.3,19 82,21.7 82,25V67C82,70.3 79.3,73 76,73H18C14.7,73 12,70.3 12,67V25C12,21.7 14.7,19 18,19Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="12"
+                android:startY="19"
+                android:endX="82"
+                android:endY="73"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="1.0" android:color="#FEF3C7" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Avatar Circle -->
+    <path android:pathData="M34,32A11,11 0 1,1 33.99,32Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="23"
+                android:startY="32"
+                android:endX="45"
+                android:endY="54"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#2DD4BF" />
+                <item android:offset="1.0" android:color="#0F766E" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M34,38A4,4 0 1,1 33.99,38Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M27,50C27,46 30,44 34,44C38,44 41,46 41,50"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Lines -->
+    <path
+        android:pathData="M50,35h22v4h-22zM50,43h16v3.5h-16zM23,58h48v4h-48z"
+        android:fillColor="#D97706" />
+
+    <!-- 3D Golden Star Badge -->
+    <path android:pathData="M73,10L76.5,17.5L84.5,18.5L78.5,24L80,32L73,28L66,32L67.5,24L61.5,18.5L69.5,17.5Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="61"
+                android:startY="10"
+                android:endX="84"
+                android:endY="32"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FEF08A" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+</vector>

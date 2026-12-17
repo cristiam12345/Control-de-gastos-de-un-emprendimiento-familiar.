@@ -1,0 +1,88 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Soft Shadow -->
+    <path
+        android:pathData="M16,80C16,76 30,74 48,74C66,74 80,76 80,80C80,84 66,86 48,86C30,86 16,84 16,80Z"
+        android:fillColor="#280F172A" />
+
+    <!-- 3D Back Indigo Folder/Block -->
+    <path
+        android:pathData="M18,22H42L47,27H76C78.2,27 80,28.8 80,31V64C80,66.2 78.2,68 76,68H18C15.8,68 14,66.2 14,64V26C14,23.8 15.8,22 18,22Z"
+        android:fillColor="#312E81" />
+    <path android:pathData="M16,19H40L45,24H74C76.2,24 78,25.8 78,28V61C78,63.2 76.2,65 74,65H16C13.8,65 12,63.2 12,61V23C12,20.8 13.8,19 16,19Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="12"
+                android:startY="19"
+                android:endX="78"
+                android:endY="65"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#818CF8" />
+                <item android:offset="1.0" android:color="#4F46E5" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Middle Amber Budget Folder -->
+    <path android:pathData="M18,32H74C77.3,32 80,34.7 80,38V68C80,71.3 77.3,74 74,74H18C14.7,74 12,71.3 12,68V38C12,34.7 14.7,32 18,32Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="12"
+                android:startY="32"
+                android:endX="80"
+                android:endY="74"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FDE68A" />
+                <item android:offset="0.45" android:color="#F59E0B" />
+                <item android:offset="1.0" android:color="#B45309" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M18,34H74C76.2,34 78,35.8 78,38V40H14V38C14,35.8 15.8,34 18,34Z"
+        android:fillColor="#66FFFFFF" />
+
+    <!-- 3D Pie Chart Floating Badge -->
+    <path
+        android:pathData="M62,44A19,19 0 1,1 61.99,44Z"
+        android:fillColor="#440F172A" />
+    <path android:pathData="M60,41A18,18 0 1,1 59.99,41Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="42"
+                android:startY="41"
+                android:endX="78"
+                android:endY="77"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="1.0" android:color="#E2E8F0" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+    <!-- Pie Slices -->
+    <path
+        android:pathData="M60,59V44A15,15 0 0,1 74,54L60,59Z"
+        android:fillColor="#0F766E" />
+    <path
+        android:pathData="M60,59L74,54A15,15 0 0,1 56,73.5L60,59Z"
+        android:fillColor="#E11D48" />
+    <path
+        android:pathData="M60,59L56,73.5A15,15 0 0,1 60,44V59Z"
+        android:fillColor="#4F46E5" />
+
+    <!-- 3D Bars on Folder Left -->
+    <path
+        android:pathData="M21,54h6v12h-6z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M30,48h6v18h-6z"
+        android:fillColor="#FEF3C7" />
+    <path
+        android:pathData="M21,42h15v3.5h-15z"
+        android:fillColor="#FFFFFF" />
+</vector>

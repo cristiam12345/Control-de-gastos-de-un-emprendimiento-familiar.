@@ -1,0 +1,97 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Soft Shadow -->
+    <path
+        android:pathData="M14,79C14,75 29,73 48,73C67,73 82,75 82,79C82,83 67,85 48,85C29,85 14,83 14,79Z"
+        android:fillColor="#280F172A" />
+
+    <!-- 3D Storefront Side Depth -->
+    <path
+        android:pathData="M66,38H78C80.2,38 82,39.8 82,42V74C82,76.2 80.2,78 78,78H66V38Z"
+        android:fillColor="#C7D2FE" />
+
+    <!-- 3D Storefront Main Facade -->
+    <path android:pathData="M18,38H68C70.2,38 72,39.8 72,42V74C72,76.2 70.2,78 68,78H18C15.8,78 14,76.2 14,74V42C14,39.8 15.8,38 18,38Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="14"
+                android:startY="38"
+                android:endX="72"
+                android:endY="78"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="1.0" android:color="#E0E7FF" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3D Store Window & Door -->
+    <path
+        android:pathData="M21,50H44V66H21Z"
+        android:fillColor="#38BDF8" />
+    <path
+        android:pathData="M21,50H44L21,62Z"
+        android:fillColor="#55FFFFFF" />
+    <path
+        android:pathData="M50,50H65V78H50Z"
+        android:fillColor="#4F46E5" />
+    <path
+        android:pathData="M61,62A1.8,1.8 0 1,1 60.99,62Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- 3D Awning Canopy (Indigo & Amber Stripes) -->
+    <path
+        android:pathData="M11,34H83L78,43H16Z"
+        android:fillColor="#312E81" />
+    <path android:pathData="M17,16H77L84,35H10Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="10"
+                android:startY="16"
+                android:endX="84"
+                android:endY="35"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#6366F1" />
+                <item android:offset="1.0" android:color="#4338CA" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+    <!-- Awning White & Gold Stripes -->
+    <path
+        android:pathData="M28,16H40L38,35H24Z"
+        android:fillColor="#FEF3C7" />
+    <path
+        android:pathData="M54,16H66L69,35H55Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- 3D Scalloped Canopy Edge -->
+    <path
+        android:pathData="M10,35C10,39 16,42 22,39C28,42 34,42 40,39C46,42 52,42 58,39C64,42 70,42 76,39C81,42 84,39 84,35H10Z"
+        android:fillColor="#3730A3" />
+
+    <!-- 3D Delivery Parcel Box in Foreground -->
+    <path
+        android:pathData="M62,58H83V78H62Z"
+        android:fillColor="#B45309" />
+    <path android:pathData="M59,55H80V76H59Z">
+        <aapt:attr name="android:fillColor">
+            <linearGradient
+                android:startX="59"
+                android:startY="55"
+                android:endX="80"
+                android:endY="76"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FDE68A" />
+                <item android:offset="1.0" android:color="#F59E0B" />
+            </linearGradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M67,55H72V64H67Z"
+        android:fillColor="#FFFFFF" />
+</vector>

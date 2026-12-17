@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cajita Familiar</string>
+    <string name="app_slogan">Control inteligente para tu emprendimiento familiar</string>
+    <string name="app_tagline_short">Cada centavo bajo control</string>
+
+    <!-- Splash & Auth -->
+    <string name="splash_loading">Cargando tu caja familiar…</string>
+    <string name="login_title">¡Bienvenido de nuevo!</string>
+    <string name="login_subtitle">Inicia sesión para gestionar los gastos del emprendimiento</string>
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_remember">Recordar sesión</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="login_demo_button">Usar cuenta demo</string>
+    <string name="login_no_account">¿Aún no tienes cuenta? Regístrate aquí</string>
+
+    <string name="register_title">Crear Cuenta Familiar</string>
+    <string name="register_subtitle">Registra tu usuario y el nombre de tu emprendimiento</string>
+    <string name="register_name_hint">Nombre completo</string>
+    <string name="register_business_hint">Nombre del emprendimiento</string>
+    <string name="register_email_hint">Correo electrónico</string>
+    <string name="register_password_hint">Contraseña (mín. 6 caracteres)</string>
+    <string name="register_confirm_password_hint">Confirmar contraseña</string>
+    <string name="register_button">Registrar Emprendimiento</string>
+    <string name="register_has_account">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Hola, %1$s</string>
+    <string name="dashboard_total_spent">Total Gastado</string>
+    <string name="dashboard_pending">Por Pagar</string>
+    <string name="dashboard_budget">Presupuesto</string>
+    <string name="dashboard_modules_title">Módulos de Gestión</string>
+    <string name="module_expenses_title">Gastos del Negocio</string>
+    <string name="module_expenses_desc">Registra, filtra y controla egresos diarios y pagos pendientes</string>
+    <string name="module_categories_title">Categorías y Presupuesto</string>
+    <string name="module_categories_desc">Organiza rubros de gasto y vigila el límite mensual</string>
+    <string name="module_suppliers_title">Proveedores</string>
+    <string name="module_suppliers_desc">Administra contactos, rubros y datos de tus proveedores</string>
+    <string name="logout_title">Cerrar sesión</string>
+    <string name="logout_confirm_msg">¿Deseas cerrar tu sesión actual en Cajita Familiar?</string>
+
+    <!-- Common Actions -->
+    <string name="btn_save">Guardar</string>
+    <string name="btn_update">Actualizar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="btn_edit">Editar</string>
+    <string name="btn_yes">Sí, continuar</string>
+    <string name="search_expenses_hint">Buscar gasto, proveedor o nota…</string>
+    <string name="search_categories_hint">Buscar categoría o descripción…</string>
+    <string name="search_suppliers_hint">Buscar proveedor, rubro o teléfono…</string>
+</resources>
